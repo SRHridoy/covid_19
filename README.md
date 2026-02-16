@@ -50,6 +50,16 @@ A beautiful and feature-rich COVID-19 tracking application built with Flutter. T
 
 ---
 
+## 🎥 Video Demo
+
+Watch the app in action:
+
+[![COVID-19 Tracker App Demo](https://img.youtube.com/vi/_gI5GVfvnoA/0.jpg)](https://youtube.com/shorts/_gI5GVfvnoA?feature=share)
+
+**[▶️ Watch on YouTube Shorts](https://youtube.com/shorts/_gI5GVfvnoA?feature=share)**
+
+---
+
 ## 🛠️ Tech Stack
 
 - **Framework:** Flutter
